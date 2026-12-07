@@ -4,4 +4,4 @@
 
 **Cache**
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,ts,dart,flutter,svelte,git,arduino,raspberrypi,linux,postgres&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,ts,dart,flutter,vue,git,arduino,raspberrypi,linux,postgres&theme=dark" />
